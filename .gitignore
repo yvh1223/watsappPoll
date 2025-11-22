@@ -1,0 +1,11 @@
+# WhatsApp data files containing phone numbers
+*.txt
+
+# CSV files with phone numbers
+*.csv
+
+# Node modules if any
+node_modules/
+
+# OS files
+.DS_Store
